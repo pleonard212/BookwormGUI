@@ -1058,11 +1058,12 @@
     _.forEach(years,function(year) {
       multiplier =
         myt.match(/_week/) ? 7 :
-        myt.match(/_month/) ? 30 :
+        myt.match(/_month/) ? 30.44 :
         1
 
       //for each date, append it to the nearby years if they exist in the original.
-      _.forEach(_.range(-span*multiplier,span*multiplier+1),function(offset) {
+      var reach = Math.floor((span + 0.5) * multiplier)
+      _.forEach(_.range(-reach,reach+1),function(offset) {
         comparator = String(parseInt(year)+offset)
         if (typeof(data[comparator]) !="undefined") {
           if (typeof(smoothingGroups[String(year)])=="undefined") {
