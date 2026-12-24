@@ -869,7 +869,7 @@
           query: JSON.stringify(query)
         },
         success: function(response) {
-          var cat_link, dataArray, i, linkData, n_pages, page, read_link, row, _k, _len3, _ref;
+          var cat_link, dataArray, i, linkData, n_pages, read_link, row, _k, _len3, _ref;
           cat_link = void 0;
           dataArray = void 0;
           i = void 0;
