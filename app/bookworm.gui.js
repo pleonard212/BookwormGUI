@@ -889,7 +889,7 @@
           _k = 0;
           _len3 = dataArray.length;
           while (_k < _len3) {
-            bookLinks.push("<li>" + dataArray[_k] + "</li>");
+            bookLinks.push("<li>" + dataArray[_k].replace(/<a\s/gi, '<a target="_blank" rel="noopener noreferrer" ') + "</li>");
             _k++;
           }
           $("ul.book-list").html("");
