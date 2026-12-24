@@ -6,7 +6,7 @@
      getSmoothing, hexColors, initializeSelectBoxes, lazyround,
      maxTime, metadata, minTime, n_pages, newEditBox, newSliders, numToReadText, 
     options, page, permQuery, renderChart, rows, runQuery, search_button, 
-    showBooks, time_array, toggler, validateQuery, year_option,bookLinks;
+    showBooks, time_array, toggler, validateQuery, year_option,bookLinks, currentChart;
     rows = 0;
     data = [];
     cts = [];
@@ -838,15 +838,16 @@
         }
       });
 
-	/* Add export handlers for buttons in GUI */
+      currentChart = chart;
+    };
+
+    // Export buttons. Attached once; they always use the chart on screen.
     $('.bw-export-png').click(function () {
-    	chart.exportChart({filename:"bookworm", type:"image/png"});
+      currentChart.exportChart({filename:"bookworm", type:"image/png"});
     });
     $('.bw-export-pdf').click(function () {
-    	chart.exportChart({filename:"bookworm", type:"application/pdf"});
+      currentChart.exportChart({filename:"bookworm", type:"application/pdf"});
     });
-
-    };
 
     $("#search_queries").on("keydown", "input.term", function(event) {
       if (event.keyCode === 13) {
