@@ -712,7 +712,13 @@
         };
         series.push(serie);
       });
-      xAxisLabel = year_option["name"];
+      if (year_option["name"] === "date_month") {
+        xAxisLabel = "Month";
+      } else if (year_option["name"] === "date_year") {
+        xAxisLabel = "Year";
+      } else {
+        xAxisLabel = year_option["name"];
+      }
       yAxisLabel = $(".active", ".counttype").data("label");
       chart = new Highcharts.Chart({
         chart: {
