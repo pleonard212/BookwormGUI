@@ -30,7 +30,7 @@
         firstQuery();
         runQuery();
       },
-      error:function(exception){console.log('Exception:'+exception);}
+      error:function(exception){console.log(exception);}
     });
 
     getHash = function() {
@@ -302,7 +302,7 @@
       try {
       	prevvalue = $("#smoothing-slider").data('slider').getValue();
       } catch (e) {
-      	console.warn("Trying to access smoothing before initialition.");
+        // console.warn("Trying to access smoothing before initialition.");
       }
       newvalue = 0;
       if (prevvalue != null) {
@@ -471,7 +471,7 @@
        try {
 		time_limits = $("#year-slider").data('slider').getValue();
 	   } catch (e) {
-		console.warn("Trying to access slider before initialization.");
+    // console.warn("Trying to access slider before initialization.");
 		time_limits = [0, 2016];
 	   }
 	limit[time_measure] = {"$gte":time_limits[0],"$lte":time_limits[1]}
@@ -631,7 +631,7 @@
       // Pulls from... where is this exactly?
       // XXX FIX
       myt = time_array[0]["dbfield"];
-      console.log(myt)
+      // console.log(myt)
       if (time_array.length === 1) {
         myt = time_array[0]["dbfield"];
       }
@@ -917,7 +917,7 @@
             return i === page;
           }).parent("li").addClass("active");
         },
-        error:function(exception){console.log('Exception:'+exception);}
+        error:function(exception){console.log(exception);}
       });
     };
     page = 1;
