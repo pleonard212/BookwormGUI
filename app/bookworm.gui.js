@@ -349,7 +349,7 @@
     fixTime = function() {
       var dateparts1, dateparts2, datestr1, datestr2, t, v;
       v = $("#year-slider").data('slider').getValue();
-      t = $("#time_measure").val();
+      t = time_array[0]["dbfield"]
       if (t === "date_month") {
         dateparts1 = getDate(v[0]).toDateString().substring(4).split(" ");
         dateparts2 = getDate(v[1]).toDateString().substring(4).split(" ");
