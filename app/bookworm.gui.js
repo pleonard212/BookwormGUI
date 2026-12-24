@@ -722,6 +722,7 @@
           spacingBottom: 10,
           zoomType: "x",
           type: "line",
+          style: {fontSize: "16px"},
           resetZoomButton: {
                 position: {
                         align: 'center',
@@ -734,6 +735,8 @@
         	// button on the chart
         	enabled: false	
         },
+        // Stay light even if the visitor uses dark mode.
+        palette: {colorScheme: "light"},
         title: {
           text: null
         },
@@ -798,7 +801,7 @@
             return "<span style=\"color: " + this.color + ";\">" + this.name + " " + q[this.index] + "</span>";
           },
           itemStyle: {
-            fontSize: "110%",
+            fontSize: "13px",
             fontWeight: "bold"
           }
         },

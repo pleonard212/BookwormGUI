@@ -27,9 +27,7 @@
     "bootstrap": "^3.3.6",
     "chosen": "^1.5.1",
     "jquery-ui-multiselect-widget": "^1.4.1",
-    "highcharts": "^4.2.3",
     "keymaster": "^1.6.3",
-    "highcharts-export-csv": "*",
     "lodash": "^4.6.1",
     "seiyria-bootstrap-slider": "^6.1.6"
   }
