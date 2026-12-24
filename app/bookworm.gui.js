@@ -522,12 +522,7 @@
       query = buildQuery();
       $("#permalink").find("input").val(permQuery());
       
-      try{
-      	updateTwitterValues(permQuery(),"Check out this #bookworm! ");
-      }
-      catch(err){
-      	console.log(err.message);
-      }
+
       $("#bw-search_error, #bw-search_warning").text("").hide();
       $("#chart").html("");
       $("#chart").addClass("loading");
