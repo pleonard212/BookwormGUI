@@ -879,7 +879,11 @@
           _k = void 0;
           _len3 = void 0;
           _ref = void 0;
-          dataArray = JSON.parse(response.replace(/.*RESULT===/,""))
+          dataArray = response
+          // Older APIs send text.
+          if (typeof response === "string") {
+            dataArray = JSON.parse(response.replace(/.*RESULT===/,""))
+          }
 
           bookLinks = [];
           _k = 0;
