@@ -382,16 +382,9 @@
     }
 
     
+    // Day 719528 is January 1, 1970. Use noon so time zones can't change the date.
     getDate = function(intval) {
-      var minDate;
-      minDate = new Date();
-      minDate.setUTCFullYear(0);
-      minDate.setUTCMonth(0);
-      minDate.setUTCDate(1);
-      minDate.setUTCSeconds(0);
-      minDate.setUTCMilliseconds(0);
-      minDate.setDate(minDate.getDate() + intval);
-      return minDate;
+      return new Date((intval - 719528 + 0.5) * 86400000);
     };
 
 
